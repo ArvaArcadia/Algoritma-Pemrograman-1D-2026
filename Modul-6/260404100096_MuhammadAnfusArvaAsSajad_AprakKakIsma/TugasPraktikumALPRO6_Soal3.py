@@ -1,8 +1,7 @@
-
 def evaluasiPC(status, ram):
     ram = int(ram)
 
-    if status == "Normal" and ram >= 8:
+    if status == "normal" and ram >= 8:
         return "Layak"
     else:
         return "Tidak Layak"
